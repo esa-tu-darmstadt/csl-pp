@@ -1,4 +1,4 @@
-conan==2.34.0
-cmake==4.4.4
+conan==2.35.0
+cmake==4.5.1
 ninja==1.13.2
 psutil==7.2.2
